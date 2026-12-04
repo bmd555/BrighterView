@@ -1,14 +1,13 @@
 ## Session Details
 
-### **Sessions are offered online (including weekend availability) at £50 per session.**
+### **Online sessions (including weekends) are £50 per session, and in-person sessions in Finnieston, Glasgow are £60 per session on Mondays (available from 18 January 2027).**
 
-I offer a complimentary 25 minute online session to see if working with me is the right fit for you.
-This session will be less therapeutic and serve more as a getting-to-know-you session where you can ask any questions you may have about myself or the approach we would take to counselling. It is an opportunity to explore your expectations of counselling and what you hope to achieve. 
+If you feel working with me could be a good fit, please get in touch to arrange a free 20-minute introductory call. This call is less therapeutic and serves as a getting-to-know-you chat where you can ask questions about me or my approach to counselling, and share what you hope to achieve.
 
-I currently work exclusively online via Teams and Zoom.
+Online sessions take place via Teams and Zoom, and in-person sessions are held in Finnieston, Glasgow.
 
-My counselling contracts are open-ended, meaning there is no pre-determined number of sessions, however we will always be working towards an eventual therapeutic end.
+My counselling contracts are open-ended, with no pre-determined number of sessions, though we will always work towards an eventual therapeutic ending.
 
-Reviews will be held every six sessions to assess how the therapy is going and if we feel it should continue.
+We will hold reviews every six sessions to check in on how therapy is going and whether to continue.
 
-Sessions are given weekly on a dedicated day/time which we will agree upon together. 
+Sessions take place weekly at a regular day and time we agree on together.
